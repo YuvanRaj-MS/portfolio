@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Elite Global Energy Pvt Ltd — Google Cover</title>
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1024px; height: 576px; overflow: hidden; font-family: 'Inter', sans-serif; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<svg width="1024" height="576" viewBox="0 0 1024 576" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061a33"/>
+      <stop offset="0.55" stop-color="#0a3358"/>
+      <stop offset="1" stop-color="#0d5a6e"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd166" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ffb627" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff8c1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunCore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#ff9f1c"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e4a5c"/>
+      <stop offset="1" stop-color="#072a3d"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#083247"/>
+      <stop offset="1" stop-color="#041a2b"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6fb2"/>
+      <stop offset="1" stop-color="#0b3d6b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb627"/>
+      <stop offset="1" stop-color="#2ec4b6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <g id="turbine">
+      <rect x="-2.2" y="0" width="4.4" height="120" fill="#cfe3ee"/>
+      <circle cx="0" cy="0" r="5" fill="#e8f3f8"/>
+      <g fill="#e8f3f8">
+        <path d="M0 0 L-3 -4 L-1.5 -70 L1.5 -70 Z"/>
+        <path d="M0 0 L-3 -4 L-1.5 -70 L1.5 -70 Z" transform="rotate(120)"/>
+        <path d="M0 0 L-3 -4 L-1.5 -70 L1.5 -70 Z" transform="rotate(240)"/>
+      </g>
+    </g>
+    <g id="pylon" stroke="#9fc4d6" stroke-width="1.6" fill="none" stroke-linejoin="round">
+      <path d="M-18 110 L-4 0 L4 0 L18 110"/>
+      <path d="M-28 22 H28 M-22 44 H22"/>
+      <path d="M-13 70 L11 40 M13 70 L-11 40 M-16 95 L14 70 M16 95 L-14 70"/>
+    </g>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1024" height="576" fill="url(#sky)"/>
+  <rect width="1024" height="576" fill="url(#grid)"/>
+
+  <!-- Sun -->
+  <circle cx="790" cy="250" r="190" fill="url(#sunGlow)"/>
+  <circle cx="790" cy="250" r="74" fill="url(#sunCore)"/>
+  <g stroke="#ffd166" stroke-opacity="0.35" stroke-width="2">
+    <circle cx="790" cy="250" r="100" fill="none"/>
+    <circle cx="790" cy="250" r="128" fill="none" stroke-dasharray="4 10"/>
+  </g>
+
+  <!-- Globe meridians over sun (global motif) -->
+  <g fill="none" stroke="#7a3d00" stroke-opacity="0.28" stroke-width="1.6">
+    <ellipse cx="790" cy="250" rx="30" ry="74"/>
+    <ellipse cx="790" cy="250" rx="56" ry="74"/>
+    <line x1="790" y1="176" x2="790" y2="324"/>
+    <path d="M722 222 Q790 236 858 222"/>
+    <path d="M716 250 H864"/>
+    <path d="M722 278 Q790 264 858 278"/>
+  </g>
+
+  <!-- Back hills -->
+  <path d="M0 420 C140 380 260 400 380 392 C520 382 600 340 760 360 C880 375 960 350 1024 340 V576 H0 Z" fill="url(#hill1)"/>
+
+  <!-- Wind turbines on the ridge -->
+  <use href="#turbine" transform="translate(640 250) scale(0.9)"/>
+  <use href="#turbine" transform="translate(905 238) scale(0.95)"/>
+  <use href="#turbine" transform="translate(975 278) scale(0.62)"/>
+
+  <!-- Transmission line -->
+  <use href="#pylon" transform="translate(560 300) scale(0.85)"/>
+  <use href="#pylon" transform="translate(1000 330) scale(0.6)"/>
+  <path d="M536 319 Q700 372 984 343" fill="none" stroke="#9fc4d6" stroke-opacity="0.55" stroke-width="1"/>
+  <path d="M584 319 Q760 380 1016 343" fill="none" stroke="#9fc4d6" stroke-opacity="0.55" stroke-width="1"/>
+
+  <!-- Front hill -->
+  <path d="M0 470 C180 440 330 455 500 448 C700 440 820 410 1024 420 V576 H0 Z" fill="url(#hill2)"/>
+
+  <!-- Solar array in foreground -->
+  <g transform="translate(560 452)">
+    <g id="row">
+      <g transform="skewX(-28)">
+        <rect x="0" y="0" width="70" height="30" fill="url(#panel)" stroke="#8cc8ff" stroke-opacity="0.55" stroke-width="1"/>
+        <path d="M17.5 0V30M35 0V30M52.5 0V30M0 15H70" stroke="#8cc8ff" stroke-opacity="0.4" stroke-width="0.8"/>
+      </g>
+      <rect x="-6" y="30" width="2" height="16" fill="#5b7f92"/>
+      <rect x="52" y="30" width="2" height="16" fill="#5b7f92"/>
+    </g>
+    <use href="#row" x="82"/>
+    <use href="#row" x="164"/>
+    <use href="#row" x="246"/>
+    <use href="#row" x="328"/>
+    <use href="#row" x="410"/>
+  </g>
+  <g transform="translate(600 506) scale(1.15)">
+    <use href="#row"/>
+    <use href="#row" x="82"/>
+    <use href="#row" x="164"/>
+    <use href="#row" x="246"/>
+    <use href="#row" x="328"/>
+  </g>
+
+  <!-- Left readability scrim -->
+  <defs>
+    <linearGradient id="scrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#041526" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#041526" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#041526" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="576" fill="url(#scrim)"/>
+
+  <!-- Logo mark -->
+  <g transform="translate(76 150)">
+    <circle cx="28" cy="28" r="27" fill="none" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M32 9 L17 32 H28 L24 47 L40 23 H29 Z" fill="#ffb627"/>
+  </g>
+  <text x="148" y="172" font-family="Inter" font-weight="600" font-size="14" letter-spacing="4.5" fill="#7fd8cf">POWER · SOLAR · WIND</text>
+  <text x="148" y="194" font-family="Inter" font-weight="500" font-size="13" letter-spacing="2" fill="#a9c3d6">PRIVATE LIMITED</text>
+
+  <!-- Wordmark -->
+  <text x="74" y="270" font-family="Inter Display" font-weight="800" font-size="64" letter-spacing="-1" fill="#ffffff">ELITE GLOBAL</text>
+  <text x="74" y="336" font-family="Inter Display" font-weight="800" font-size="64" letter-spacing="10" fill="#ffb627">ENERGY</text>
+
+  <rect x="76" y="362" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="76" y="402" font-family="Inter" font-weight="400" font-size="22" fill="#e3eef6">Powering a sustainable tomorrow.</text>
+  <text x="76" y="432" font-family="Inter" font-weight="400" font-size="15" letter-spacing="0.4" fill="#9fb8ca">Renewable energy solutions for homes, businesses &amp; industry</text>
+</svg>
+</body>
+</html>
